@@ -1,0 +1,10 @@
+{
+  "vocab_sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+  "trading_days": 1246,
+  "core": 3485,
+  "core_aligned": 3481,
+  "core_3_vol5": 170,
+  "core_3_multi_vol5": 128,
+  "core_unknown_tokens": 0,
+  "checks": "passed"
+}

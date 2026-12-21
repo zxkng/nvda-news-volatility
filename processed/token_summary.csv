@@ -1,0 +1,6 @@
+﻿field,documents,tokens,median,p95,maximum,split_docs,chunks,unknown_tokens,encoding_issues,missing_signal
+headline,4206,75835,17.0,29,48,0,4206,0,0,4
+snippet,2941,141355,35.0,114,345,0,2941,5,0,0
+excerpt,678,285110,464.0,487,514,1,679,0,0,0
+nvda_sentences,3315,529841,100.0,416,1018,90,3405,5,1,0
+text,3315,2944746,620.0,1758,30435,2020,7431,810,3,0
